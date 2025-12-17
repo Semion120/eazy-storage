@@ -1,0 +1,7 @@
+{
+    "[go]": {
+        "editor.formatOnSave": true
+    },
+    "go.formatTool": "goimports",
+    "go.useLanguageServer": true
+}

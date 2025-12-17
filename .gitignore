@@ -1,0 +1,50 @@
+# Ignore binary output directories
+bin/
+build/
+dist/
+static/ 
+
+# Temporary files and backups
+*.bak
+*.swp
+*~
+.DS_Store
+
+# Cache files and directories
+.idea/
+.cache/
+
+# Dependency management artifacts
+vendor/
+deps/
+
+# Build artifacts
+*.a
+*.exe
+*.so
+*.dylib
+*.test
+*.log
+*.out
+*.prof
+
+# Test coverage reports
+cover.out
+coverage.txt
+
+# Configuration files that might contain sensitive information
+.env*
+
+# Generated protobuf files
+*.pb.go
+
+# Local configuration or cache folders
+__pycache__
+
+# Exclude specific tools' outputs
+.PyCharm*
+*.sublime-project
+*.sublime-workspace
+
+
+# Node.js
