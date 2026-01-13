@@ -5,11 +5,20 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Launch Package",
+            "name": "Debug",
             "type": "go",
             "request": "launch",
-            "mode": "auto",
-            "program": "${workspaceFolder}/cmd/main.go"
+            "mode": "debug",
+            // Указываем путь к main.go проекта относительно корневой папки
+            "program": "${workspaceFolder}/cmd/server/main.go",
+            // Передаем переменные окружения, если нужно, например, токен:
+            "env": {
+                "ADMIN_TOKEN": "super-secret-token"
+            },
+            // Убеждаемся, что рабочий каталог - корень проекта, 
+            // чтобы папки storage и go.mod были найдены
+            "cwd": "${workspaceFolder}",
+            "args": []
         }
     ]
 }
